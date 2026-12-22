@@ -4,6 +4,15 @@
 
 news:
 
+  - date: "2026-12-22"
+    title: "Jaehong Jung wins IEEE SSCS Predoctoral Achievement Award and 2026 Kenneth Smith Prize"
+    body: >
+      Congratulations to Jaehong Jung (co-advised by Prof. Anantha
+      Chandrakasan) on receiving the IEEE Solid-State Circuits Society
+      Predoctoral Achievement Award, together with the 2026 Kenneth Smith
+      Prize, one of the two top prizes given to the most outstanding
+      applicants each year. The award will be presented at ISSCC 2027.
+
   - date: "2026-11-07"
     title: "SLIC: small language models for analog circuit optimization accepted to NeurIPS 2026"
     body: >
